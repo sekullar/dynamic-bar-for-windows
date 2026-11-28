@@ -80,6 +80,7 @@ Hook'lar `node` ister (PATH'te olmalı). Üç özelliği (canlı durum, bardan o
 | Belirti | Çözüm |
 |---|---|
 | Bar görünmüyor | Tam ekran uygulama olabilir (Ayarlar > "Tam ekranda gizle"). Tray > Günlüğü aç. |
+| Üst bar / Dock yerel çizilmiyor, "Bu uygulamanın bir kısmı engellendi" bildirimi | Windows 11 Akıllı Uygulama Denetimi imzasız `MacShell` dosyalarını engelliyor. Windows Güvenliği → Uygulama ve tarayıcı denetimi → Akıllı Uygulama Denetimi ayarları → **Kapalı** (kapatınca Windows sıfırlanmadan yeniden açılamaz). |
 | Claude durumu gelmiyor | `node cli.js setup-claude` çalıştır, Claude Code'u yeniden başlat. Rahatsız etme açık olmasın. |
 | 4 parmak hareketi sonrası tıklama tepkisiz | `npm install` yapıldığından emin ol (`koffi`). Bar kendi yedek tıklamasını kullanır. |
 | `npm run dist` EBUSY hatası | OneDrive içinde derlerken olur: `npx electron-builder --win -c.directories.output=C:/Temp/dist` |
